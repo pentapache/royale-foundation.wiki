@@ -89,6 +89,14 @@ Panels can also have content on the left and right sides of the title. You do th
 ```
 Since the app developer is supplying whatever controls that want in the TitleBar area, the app developer can connect the actions as needed.
 
+## DateChooser and DateField
+
+HTML5 has the <input type="date"> (and variants) element, but this is not supported on all browsers yet, so I brought over DateChooser and DateField. These components are almost entirely composed of other Foundation components. 
+
+The layout of DateChooser uses CSS Grid which is available on the browsers I tested (I did need to update to the latest Firefox revision). 
+
+DateField pops up a DateChooser. DateField makes use of the IPopUpHost implemented by Application. I did extend IPopUpHost to have functions to make it easier to pop-up and pop-down the components.
+
 ## DataBinding
 
 I did not bring in data binding, it is on the too-do list. 
@@ -97,6 +105,8 @@ I did not bring in data binding, it is on the too-do list.
 
 There are a handful of things I would like to to do change, some of which is code cleaning and documentation.
 
-* The ButtonBar, SelectList, and ToggleButtonBar have their itemRenderer classes hard-coded. I would like to pull them from CSS as is done in ASJS/Basic. This is a nice feature and while I don't expect any other type of control to be in a ButtonBar, perhaps someone wants an extended Button of some type to be there.
 * Implement row and column spanning as beads to the DataTable.
 * Add forecast data to the WeatherExample.
+* Add the divided box containers.
+* Make iFrames available as a component and somehow allow the loaded app to have access to the main app.
+* DataTree, an extension of DataTable.
