@@ -43,6 +43,8 @@ You will find that Foundation has only a handful of beads: some layouts, a few a
 
 > The Application has no initial view or view bead. As with Apache Flex, the main application file is itself a component.
 
+There are also no model beads yet. I did not want to create model beads just for the sake of having them. And while it is a nice separation to have models available for data exchange between the component strand and, say a controller bead, I found that having the components use standard interfaces (e.g., ISelectable) worked well enough for me. That's not to say there cannot be models, but they did not make it into this version.
+
 ### Pay as You Go
 
 Foundation is more "PAYG lite". Since the browser does so much for you, and the HTML elements - especially input - have much already built in, I included those features directly. Not all, but most. For example, there is a PasswordBead that just changes the native <input> element's type to "password". It is mostly to prove that this framework will support PAYG, but perhaps not as aggressively as ASJS/Basic.
