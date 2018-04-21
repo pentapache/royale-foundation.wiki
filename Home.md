@@ -93,9 +93,9 @@ Since the app developer is supplying whatever controls that want in the TitleBar
 
 ## DateChooser and DateField
 
-HTML5 has the <input type="date"> (and variants) element, but this is not supported on all browsers yet, so I brought over DateChooser and DateField. These components are almost entirely composed of other Foundation components. 
+HTML5 has the ``<input type="date">`` (and variants) element, but this is not supported on all browsers yet, so I built DateChooser and DateField. These components are almost entirely composed of other Foundation components. 
 
-The layout of DateChooser uses CSS Grid which is available on the browsers I tested (I did need to update to the latest Firefox revision). 
+The layout of DateChooser uses CSS Grid which is available on the browsers I tested (I did need to update to the latest Firefox revision) and makes it very easy to produce the calendar layout without having to do it in code; a real time saver.
 
 DateField pops up a DateChooser. DateField makes use of the IPopUpHost implemented by Application. I did extend IPopUpHost to have functions to make it easier to pop-up and pop-down the components.
 
