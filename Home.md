@@ -15,13 +15,13 @@ I created royale-foundation repo separately from royale-asjs because I did not w
 
 > At the moment, Foundation does not build with maven, but it should just be a matter of adjusting the `pom.xml` files.
 
-I also made some changes to `frameworks/projects/Core`. Specially to the IUIBase interface. I wound up extending it and consequently, some other classes that depended on it in the Core project were changed (which means it would not quick to integrate Foundation into the royale-asjs repository, but there are not that different). Foundation does not use UIBase, but rather UIComponent (name borrowed from Apache Flex) and all components descend from this class.
+I also made some changes to `frameworks/projects/Core`. Specially to the IUIBase interface. I wound up extending it and consequently, some other classes that depended on it in the Core project were changed. Foundation does not use UIBase, but rather UIComponent (name borrowed from Apache Flex) and all components descend from this class.
 
 Once you have built the framework projects you can build the examples:
 
-* **ListExample** shows DataList and DataTable.
 * **ContainersExample** shows the various configurations of the Container component.
 * **ControlsExample** shows all of the controls currently in Foundation.
+* **ListExample** shows DataList and DataTable.
 * **ShapesExample** shows the SVG components.
 * **WeatherExample** demonstrates a working application that retrieves current weather conditions.
 
