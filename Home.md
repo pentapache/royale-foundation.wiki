@@ -20,6 +20,7 @@ I also made some changes to `frameworks/projects/Core`. Specially to the IUIBase
 Once you have built the framework projects you can build the examples:
 
 * **ContainersExample** shows the various configurations of the Container component.
+> ![Containers Example](https://github.com/pentapache/royale-foundation/blob/master/examples/wiki/images/ContainersExample001.jpeg)
 * **ControlsExample** shows all of the controls currently in Foundation. 
 > ![Some Controls](https://github.com/pentapache/royale-foundation/blob/master/examples/wiki/images/ControlsExample001.jpeg)
 * **ListExample** shows DataList and DataTable. 
