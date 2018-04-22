@@ -109,10 +109,12 @@ I did not bring in data binding, it is on the too-do list.
 
 ## What's Next
 
-There are a handful of things I would like to to do change, some of which is code cleaning and documentation.
+There are a handful of things I would like to do or change, in no particular order.
 
+* Add data binding.
 * Implement row and column spanning as beads to the DataTable.
 * Add forecast data to the WeatherExample.
 * Add the divided box containers.
 * Make iFrames available as a component and somehow allow the loaded app to have access to the main app.
 * DataTree, an extension of DataTable.
+* A GraphicsContainer to nest and group the SVG components.
