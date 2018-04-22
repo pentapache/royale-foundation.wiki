@@ -22,7 +22,7 @@ Once you have built the framework projects you can build the examples:
 * **ContainersExample** shows the various configurations of the Container component.
 * **ControlsExample** shows all of the controls currently in Foundation. ![Some Controls](https://github.com/pentapache/royale-foundation/blob/master/examples/wiki/images/ControlsExample001.jpeg)
 * **ListExample** shows DataList and DataTable. ![Lists](https://github.com/pentapache/royale-foundation/blob/master/examples/wiki/images/ListExample001.jpeg)
-* **ShapesExample** shows the SVG components.
+* **ShapesExample** shows the SVG components. ![Shapes (SVG)](https://github.com/pentapache/royale-foundation/blob/master/examples/wiki/images/ShapesExample001.jpeg)
 * **WeatherExample** demonstrates a working application that retrieves current weather conditions.
 
 There is some styling in the example applications, but most of it is in the `themes/Foundation/foundation.css` style sheet.
