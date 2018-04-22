@@ -54,6 +54,17 @@ There are also no model beads yet. I did not want to create model beads just for
 
 Foundation is more "PAYG lite". Since the browser does so much for you, and the HTML elements - especially input - have much already built in, I included those features directly. Not all, but most. For example, there is a PasswordBead that just changes the native ``<input>`` element's type to "password". It is mostly to prove that this framework will support PAYG, but perhaps not as aggressively as ASJS/Basic.
 
+### CSS and className
+
+My approach to styling and class selectors is pretty simple. Nearly everything can be styled in CSS and Foundation relies on that, really. To help that along, I adopted the following policy with respect to the class selector:
+
+1. The components have a `classNameList`which is built using the functions, `setClassName()`, `addClassName()`, and `removeClassName()`. 
+1. The `setClassName()` function replaces the classNameList, started it fresh.
+1. The `addClassName()` function appends the given class selector name to the end of the list. Most components use this so there is a chain of selectors.
+1. The `replaceClassName()` function removes the given name from the list. Using this function with `addClassName()` is a convenient way to set and remove selection styles.
+
+Finally, using `className=` in MXML (or `c.className=` in ActionScript) places this class selector name as the final name - always. This means if an app developer sets a class name they are sure to have its styles take precedence over any set for the component hierarchy. 
+
 ### Lists
 
 A huge difference between Foundation and ASJS/Basic is how lists and data are treated. For this, I went in a completely different direction and made use of the "delegate pattern" where the work to build the list is put off some place else, mainly on the shoulders of the app developer. In some ways, the DataItemRendererMapper classes in ASJS/Basic are delegates, but unlike them, Foundation cares very little about your data.
