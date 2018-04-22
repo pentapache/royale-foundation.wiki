@@ -1,6 +1,6 @@
 # Welcome to the royale-foundation wiki!
 
-Apache Royale Foundation is a UI framework I created to take what I've learned working on the Royale project and make something that was strictly focused on HTML/JavaScript. As I was working on the Flex MX emulation components, I would write down some ideas and started to flush things out. Foundation is the result. I have to say it was a liberating experience and quite a lot of fun.
+Apache Royale Foundation is a UI framework I created to take what I've learned working on the Royale project and make something that was strictly focused on HTML/JavaScript. Over the course of working on FlexJS, then Royale, I scribbled ideas and then, while working on the Flex MX emulation components, some ideas started to come together. I made some tentative components and flushed things out. Foundation is the result. I have to say it was a liberating experience and quite a lot of fun.
 
 I had three goals in mind:
 1. Make a framework independent of Basic and Express but based on the Core project work.
@@ -11,7 +11,7 @@ Foundation achieves all three of these goals. I really wanted the Foundation kit
 
 ## Building Foundation
 
-I created royale-foundation repo separately from royale-asjs because I did not want to muck with or mess up the royale-asjs repo, even with a separate branch. I copied what was needed from asjs and set foundation up to build independently. Once you have downloaded the repo you should be able to build it using ANT, including the examples.
+I created `royale-foundation` repo separately from `royale-asjs` because I did not want to muck with or mess up the royale-asjs repo, even with a separate branch. I copied what was needed from ASJA and set Foundation up to build independently. Once you have downloaded the repo you should be able to build it using ANT, including the examples.
 
 > At the moment, Foundation does not build with maven, but it should just be a matter of adjusting the `pom.xml` files.
 
@@ -33,7 +33,7 @@ As of now, Foundation has two dozen or so components and a handful of beads. I t
 
 ### HTML 5
 
-I tried to embrace HTML 5 when things were available on my target browsers: Safari, Chrome, and Firefox. For example, there is a NumericStepper only because <input type="number"> is supported on those browsers. Had there not been that support, than NumericStepper would have been more complex.
+I tried to embrace HTML 5 when things were available on my target browsers: Safari, Chrome, and Firefox. For example, there is a NumericStepper only because <input type="number"> is supported on those browsers. Had there not been that support, than NumericStepper would have been more complex (see DateField).
 
 > I have tested Foundation and the examples on macOS High Sierra using Safari, Chrome, and Firefox browsers. I have not tested it on Windows or any mobile systems.
 
@@ -47,7 +47,7 @@ There are also no model beads yet. I did not want to create model beads just for
 
 ### Pay as You Go
 
-Foundation is more "PAYG lite". Since the browser does so much for you, and the HTML elements - especially input - have much already built in, I included those features directly. Not all, but most. For example, there is a PasswordBead that just changes the native <input> element's type to "password". It is mostly to prove that this framework will support PAYG, but perhaps not as aggressively as ASJS/Basic.
+Foundation is more "PAYG lite". Since the browser does so much for you, and the HTML elements - especially input - have much already built in, I included those features directly. Not all, but most. For example, there is a PasswordBead that just changes the native ``<input>`` element's type to "password". It is mostly to prove that this framework will support PAYG, but perhaps not as aggressively as ASJS/Basic.
 
 ### Lists
 
