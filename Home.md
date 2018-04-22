@@ -15,7 +15,7 @@ I created `royale-foundation` repo separately from `royale-asjs` because I did n
 
 > At the moment, Foundation does not build with maven, but it should just be a matter of adjusting the `pom.xml` files.
 
-I also made some changes to `frameworks/projects/Core`. Specially to the IUIBase interface. I wound up extending it and consequently, some other classes that depended on it in the Core project were changed. Foundation does not use UIBase, but rather UIComponent (name borrowed from Apache Flex) and all components descend from this class.
+I also made some changes to `frameworks/projects/Core`, specifically to the IUIBase interface. I wound up extending it and consequently, some other classes that depended on it in the Core project were changed. Foundation does not use UIBase, but rather UIComponent (name borrowed from Apache Flex) and all components descend from this class.
 
 Once you have built the framework projects you can build the examples:
 
@@ -38,7 +38,7 @@ As of now, Foundation has two dozen or so components and a handful of beads. I t
 
 ### HTML 5
 
-I tried to embrace HTML 5 when things were available on my target browsers: Safari, Chrome, and Firefox. For example, there is a NumericStepper only because <input type="number"> is supported on those browsers. Had there not been that support, than NumericStepper would have been more complex (see DateField).
+I tried to embrace HTML 5 when things were available on my target browsers: Safari, Chrome, and Firefox. For example, NumericStepper uses `<input type="number">` because it is supported on those browsers. Had there not been that support, then NumericStepper would have been more complex (see DateField).
 
 > I have tested Foundation and the examples on macOS High Sierra using Safari, Chrome, and Firefox browsers. I have not tested it on Windows or any mobile systems.
 
@@ -121,7 +121,7 @@ Foundation has a small set of SVG components: Rectangle, Ellipse, Polygon, and P
 
 ## DataBinding
 
-I did not bring in data binding, it is on the too-do list. 
+I did not bring in data binding, it is on the to-do list. I modeled the WeatherExample after DataBindingExample (in royale-asjs), but used events in place of data binding.
 
 ## What's Next
 
