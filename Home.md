@@ -20,10 +20,14 @@ I also made some changes to `frameworks/projects/Core`. Specially to the IUIBase
 Once you have built the framework projects you can build the examples:
 
 * **ContainersExample** shows the various configurations of the Container component.
-* **ControlsExample** shows all of the controls currently in Foundation. ![Some Controls](https://github.com/pentapache/royale-foundation/blob/master/examples/wiki/images/ControlsExample001.jpeg)
-* **ListExample** shows DataList and DataTable. ![Lists](https://github.com/pentapache/royale-foundation/blob/master/examples/wiki/images/ListExample001.jpeg)
-* **ShapesExample** shows the SVG components. ![Shapes (SVG)](https://github.com/pentapache/royale-foundation/blob/master/examples/wiki/images/ShapesExample001.jpeg)
-* **WeatherExample** demonstrates a working application that retrieves current weather conditions.
+* **ControlsExample** shows all of the controls currently in Foundation. 
+> ![Some Controls](https://github.com/pentapache/royale-foundation/blob/master/examples/wiki/images/ControlsExample001.jpeg)
+* **ListExample** shows DataList and DataTable. 
+> ![Lists](https://github.com/pentapache/royale-foundation/blob/master/examples/wiki/images/ListExample001.jpeg)
+* **ShapesExample** shows the SVG components. 
+> ![Shapes (SVG)](https://github.com/pentapache/royale-foundation/blob/master/examples/wiki/images/ShapesExample001.jpeg)
+* **WeatherExample** demonstrates a working application that retrieves current weather conditions. 
+> ![Weather Example](https://github.com/pentapache/royale-foundation/blob/master/examples/wiki/images/WeatherExample001.jpeg)
 
 There is some styling in the example applications, but most of it is in the `themes/Foundation/foundation.css` style sheet.
 
