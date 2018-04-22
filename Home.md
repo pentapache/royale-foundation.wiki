@@ -99,6 +99,10 @@ The layout of DateChooser uses CSS Grid which is available on the browsers I tes
 
 DateField pops up a DateChooser. DateField makes use of the IPopUpHost implemented by Application. I did extend IPopUpHost to have functions to make it easier to pop-up and pop-down the components.
 
+## SVG
+
+Foundation has a small set of SVG components: Rectangle, Ellipse, Polygon, and Path. These components can be used in itemRenderers (the ListExample uses Ellipse) for charts (TBD). You can style (fill, stroke) the components using CSS.
+
 ## DataBinding
 
 I did not bring in data binding, it is on the too-do list. 
