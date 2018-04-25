@@ -9,7 +9,7 @@ I had three goals in mind:
 
 Simple(jsonly) achieves all three of these goals. I really wanted the Simple(jsonly) kit classes to generate the DOM structure and leave the layout and styling to CSS. While there is some of that in the code, it is very, very minimal.
 
-## Building Foundation
+## Building Simple(jsonly)
 
 I created `royale-simple-jsonly` repo separately from `royale-asjs` because I did not want to muck with or mess up the royale-asjs repo, even with a separate branch. I copied what was needed from ASJA and set Simple(jsonly) up to build independently. Once you have downloaded the repo you should be able to build it using ANT, including the examples.
 
@@ -81,7 +81,7 @@ There is another type of list in Simple(jsonly): list components that require ve
 
 ### Panel
 
-I decided to take a simpler approach to Panel in Foundation. In Flex, the Panel was this container that provided a proxy for the internal container that really held the UI elements in the Panel. That is, if you did: panel.getChildAt(3) the Panel really pulled child 3 from its internal content area. 
+I decided to take a simpler approach to Panel in Simple(jsonly). In Flex, the Panel was this container that provided a proxy for the internal container that really held the UI elements in the Panel. That is, if you did: panel.getChildAt(3) the Panel really pulled child 3 from its internal content area. 
 
 Panel in Simple(jsonly) does not work like that and is more open. Panel is just a shell with a TitleBar and optional ControlBar. You make the Panel's content area whatever you want it to be. If you look at the ContainersExample, you will see that Panel has a VBox as its content area child. If you want to access anything in the Panel, you address your own content area element directly.
 
